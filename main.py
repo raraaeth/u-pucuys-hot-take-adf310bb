@@ -1,7 +1,5 @@
-"""Entry for the make.fun "Hot Take" bounty.
-
-Writes a single one-line hot take to entry.txt in the output
-directory, with no trailing newline.
+"""Write the entry line for the "Hot Take" make.fun bounty.
+Writes the fixed one-liner to entry.txt with no trailing newline.
 """
 
 import os
